@@ -59,13 +59,13 @@ To get a copy of Passwords up and running on your local machine, follow these st
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/devbertskie/password-manager.git
+   git clone https://github.com/devbertskiee/next-password-manager.git
    ```
 
    After successful cloned. Head over to the project directory
 
    ```bash
-   cd password-manager
+   cd next-password-manager
    ```
 
 2. **Install Dependencies**:
